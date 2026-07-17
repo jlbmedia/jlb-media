@@ -1,0 +1,82 @@
+<header>
+  <div class="container nav">
+    <a class="brand" href="/" aria-label="JLB Media home">
+      <img
+        src="/images/jlb-media-logo-horizontal.png"
+        alt="JLB Media"
+        class="brand-logo"
+      />
+    </a>
+
+    <nav aria-label="Primary navigation">
+      <a href="/publishing-properties/">Publishing Properties</a>
+      <a href="/editorial-standards/">Editorial Standards</a>
+      <a href="/partner-with-us/">Partner With Us</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #e4e9ef;
+  }
+
+  .nav {
+    min-height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    text-decoration: none;
+  }
+
+  .brand-logo {
+    display: block;
+    width: min(295px, 28vw);
+    height: auto;
+    max-height: 52px;
+    object-fit: contain;
+    object-position: left center;
+  }
+
+  nav {
+    display: flex;
+    gap: 1.2rem;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #32435a;
+  }
+
+  @media (max-width: 900px) {
+    .brand-logo {
+      width: min(250px, 35vw);
+      max-height: 44px;
+    }
+  }
+
+  @media (max-width: 760px) {
+    nav {
+      display: none;
+    }
+
+    .nav {
+      min-height: 62px;
+    }
+
+    .brand-logo {
+      width: min(230px, 68vw);
+      max-height: 38px;
+    }
+  }
+</style>

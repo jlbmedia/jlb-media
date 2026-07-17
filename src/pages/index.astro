@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+<BaseLayout title="JLB Media | Independent Consumer Publishing" description="JLB Media creates educational and comparison-focused consumer content, including Care Path Compare for U.S. telehealth research.">
+  <Header />
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Independent Consumer Publishing</div>
+          <h1>Clear, responsible content for important consumer decisions.</h1>
+          <p>JLB Media develops educational and comparison-focused digital resources that help people research products, services, and care options before choosing a provider or making a purchase.</p>
+          <div class="actions">
+            <a class="btn primary" href="/partner-with-us/">Partner With Us</a>
+            <a class="btn secondary" href="/publishing-properties/">View Publishing Properties</a>
+          </div>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <picture>
+            <source srcset="/images/JLB-Media-and-partners-600x600.webp" type="image/webp" />
+            <img
+              src="/images/JLB-Media-and-partners-600x600.png"
+              alt=""
+              width="600"
+              height="600"
+              class="hero-visual"
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip"><div class="container"><div class="pill-row"><span class="pill">U.S.-focused audiences</span><span class="pill">Education-first content</span><span class="pill">Transparent disclosures</span><span class="pill">Responsible health claims</span></div></div></section>
+
+    <section class="section soft featured-property"><div class="container property"><div><div class="eyebrow">Featured Publishing Property</div><h2>Care Path Compare</h2><p>Care Path Compare helps adults in the United States research legitimate online care options before selecting a provider. Initial coverage includes clinician-supervised weight management, hair-loss treatment, online skin care, men’s health, and telehealth safety.</p><a class="btn primary" href="https://carepathcompare.com" target="_blank" rel="noopener">Visit Care Path Compare</a></div><div class="logo-card property-visual"><img src="/images/jlb-media-logo.png" alt="JLB Media logo"/></div></div></section>
+
+    <section class="section"><div class="container"><div class="eyebrow">How We Publish</div><h2>Education first. Clear recommendations second.</h2><div class="grid cards"><article class="card"><h3>Educational Guides</h3><p>Plain-language resources built around real consumer questions, costs, eligibility, and practical decision points.</p></article><article class="card"><h3>Profiles & Comparisons</h3><p>Structured evaluations that explain features, limitations, important terms, and meaningful differences.</p></article><article class="card"><h3>Organic Distribution</h3><p>Search-led publishing, Pinterest, and other appropriate channels that direct readers to useful educational pages.</p></article></div></div></section>
+
+    <section class="section soft"><div class="container property"><div><div class="eyebrow">Editorial Approach</div><h2>Careful with claims. Clear about relationships.</h2><p>We distinguish general education from medical advice, avoid unsupported outcomes, use qualified language where results vary, and clearly disclose affiliate relationships.</p><a class="btn secondary" href="/editorial-standards/">Read Editorial Standards</a></div><div class="checklist"><div class="check"><span>✓</span><p>Advertiser-approved and verifiable source information</p></div><div class="check"><span>✓</span><p>No guaranteed weight-loss, treatment, hair-growth, or performance outcomes</p></div><div class="check"><span>✓</span><p>Visible affiliate disclosures and responsible calls to action</p></div><div class="check"><span>✓</span><p>Consumer-protection considerations built into partner review</p></div></div></div></section>
+
+    <section class="section"><div class="container"><div class="notice"><strong>Current growth stage:</strong> JLB Media is building a focused publishing portfolio and establishing relationships with reputable networks and brands. We do not publish inflated audience figures or unsupported performance claims.</div></div></section>
+
+    <section class="section soft"><div class="container"><div class="eyebrow">Partnerships</div><h2>Work with a responsible, education-led publisher.</h2><p>We welcome conversations with affiliate networks, telehealth providers, wellness companies, and other consumer brands that value clear information and transparent promotion.</p><a class="btn primary" href="/partner-with-us/">Submit a Partnership Inquiry</a></div></section>
+  </main>
+  <Footer />
+</BaseLayout>
